@@ -1,4 +1,4 @@
-I compared the current `main` of your repo with `megakid/ha_hildebrand_glow_ihd_mqtt` at `main` (`804a1b6`, 20 Nov 2026). The two repos don't share any git history: yours starts from an "Add files via upload" commit, not a GitHub fork. So this is a file-by-file comparison, not a commit list.
+Comparison of the current `main` of this repo with `megakid/ha_hildebrand_glow_ihd_mqtt` at `main` (`804a1b6`, 20 Nov 2026).
 
 ## Packaging and metadata
 
